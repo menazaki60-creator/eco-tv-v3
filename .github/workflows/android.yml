@@ -13,12 +13,12 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: '17'
+          java-version: 17
       - uses: android-actions/setup-android@v3
       - name: Build debug APK
         run: |
           chmod +x gradlew || true
-          gradle :app:assembleDebug --no-daemon
+          ./gradlew :app:assembleDebug --no-daemon
       - uses: actions/upload-artifact@v4
         with:
           name: navy-tv-debug-apk
