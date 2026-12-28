@@ -1,0 +1,20 @@
+name: EcoTV
+options:
+  bundleIdPrefix: com.navytv
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  EcoTV:
+    type: application
+    platform: iOS
+    sources: [EcoTV]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.navytv.player
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        INFOPLIST_FILE: EcoTV/Info.plist
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SWIFT_VERSION: "5.9"
+    info:
+      path: EcoTV/Info.plist
